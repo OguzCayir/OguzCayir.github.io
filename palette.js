@@ -6,6 +6,7 @@
   const dlg = document.getElementById("palette");
   const input = document.getElementById("pal-input");
   const list = document.getElementById("pal-list");
+  const note = (name) => { if (window.trackEvent) window.trackEvent(name); };
   const go = (id) => () => {
     const el = document.getElementById(id);
     el.scrollIntoView();
@@ -20,9 +21,9 @@
     { label: "Skills", hint: "#skills", act: go("skills") },
     { label: "Outside work", hint: "#beyond", act: go("beyond") },
     { label: "Download CV (PDF)", hint: "pdf", act: () => { const a = document.createElement("a"); a.href = "Oguz-Kagan-Cayir-CV.pdf"; a.download = ""; document.body.appendChild(a); a.click(); a.remove(); } },
-    { label: "Email Oguz", hint: "mailto", act: () => (location.href = "mailto:oguzcayir99@gmail.com") },
-    { label: "Open GitHub", hint: "link", act: () => (location.href = "https://github.com/OguzCayir") },
-    { label: "Open LinkedIn", hint: "link", act: () => (location.href = "https://www.linkedin.com/in/oguz-kagan-cayir/") },
+    { label: "Email Oguz", hint: "mailto", act: () => { note("email"); location.href = "mailto:oguzcayir99@gmail.com"; } },
+    { label: "Open GitHub", hint: "link", act: () => { note("github-profile"); location.href = "https://github.com/OguzCayir"; } },
+    { label: "Open LinkedIn", hint: "link", act: () => { note("linkedin"); location.href = "https://www.linkedin.com/in/oguz-kagan-cayir/"; } },
   ];
   let shown = ITEMS, sel = 0;
 

@@ -354,7 +354,7 @@
           <li>
             <span class="perm" aria-hidden="true">drwxr-xr-x</span>
             <div><h3><a href="https://github.com/OguzCayir/OguzCayir.github.io">portfolio/</a></h3>
-              <p>This site: plain HTML, CSS and JavaScript with no dependencies. The hero demo is a small NSGA-II-style
+              <p>This site: plain HTML, CSS and JavaScript with no framework or build step. The hero demo is a small NSGA-II-style
                 optimiser drawn on canvas.</p></div>
             <span class="lang">HTML · CSS · JS</span>
           </li>
@@ -417,6 +417,14 @@
     </p>
     <p class="small">Based in London, with full right to work in the UK (Indefinite Leave to Remain). Interested in
       applying machine learning and optimisation to logistics and operational decision-making.</p>
+    <div class="small privacy" id="privacy">
+      <p>This site uses <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a> to count visits: page,
+        referring site or link tag, approximate location (country or region), browser, operating system, screen size,
+        and clicks on links and the demo. No cookies are used and IP addresses are not stored. The figures are used
+        only to understand and improve this site. Turning counting off saves that choice in your browser.</p>
+      <button id="stats-toggle" type="button" hidden>Turn off visit counting</button>
+      <span id="stats-status" role="status"></span>
+    </div>
   </footer>
 
   <dialog id="palette" aria-label="Command palette">
@@ -425,6 +433,7 @@
     <p class="pal-foot">↑↓ move · Enter open · Esc close</p>
   </dialog>
 
+  <script src="stats.js" defer></script>
   <script src="lab.js" defer></script>
   <script src="palette.js" defer></script>
 </body>

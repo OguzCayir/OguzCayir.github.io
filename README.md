@@ -17,7 +17,7 @@ University London, researching demand forecasting and multi-objective routing op
 
 ## Tech
 
-Plain HTML, CSS and JavaScript, with no framework, no build step and no dependencies.
+Plain HTML, CSS and JavaScript, with no framework and no build step. The only third-party script is GoatCounter (cookieless visit counts, with an opt-out in the footer).
 
 - Canvas 2D for the demo and inline SVG for the route map
 - Self-hosted Instrument Serif font (SIL Open Font License) and WebP images
@@ -32,6 +32,7 @@ Oguz-Kagan-Cayir-CV.pdf  downloadable CV (web copy, no phone number)
 style.css         styles
 lab.js            live Pareto-front routing demo
 palette.js        Ctrl/⌘K command palette
+stats.js          visit counting and opt-out
 img/              optimised images and social share image (og.jpg)
 fonts/            Instrument Serif (latin subset)
 resources/images/ original photos
