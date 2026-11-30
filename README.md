@@ -35,7 +35,6 @@ palette.js        Ctrl/⌘K command palette
 img/              optimised images and social share image (og.jpg)
 fonts/            Instrument Serif (latin subset)
 resources/images/ original photos
-legacy/           previous version of the site (not indexed)
 ```
 
 ## Run locally

@@ -251,3 +251,14 @@ h1 { font-size: clamp(3rem, 7vw, 6.2rem); }
 .grades li b { flex: none; }
 .grade-note { font-size: .8rem; color: var(--muted); margin: .8rem 0 0; line-height: 1.45; }
 .ticks .m { color: var(--ink); }
+
+/* research: full-width dissertation card, coursework as a small block at the end */
+.research-grid { grid-template-columns: 1fr; }
+.coursework { margin-top: 2rem; }
+.coursework h3 { font: 400 1.4rem/1.1 var(--serif); margin: 0 0 .6rem; }
+.coursework .ticks { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2.5rem; }
+@media (min-width: 961px) {
+  .paper dl { display: block; columns: 2; column-gap: 3rem; }
+  .paper dl div { break-inside: avoid; padding-bottom: .6rem; }
+}
+@media (max-width: 960px) { .coursework .ticks { grid-template-columns: 1fr; } }
